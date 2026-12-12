@@ -1,0 +1,33 @@
+# Python environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Private configuration
+.env
+.env.*
+!.env.example
+
+# SQLite databases
+*.db
+*.db-wal
+*.db-shm
+
+# Camera captures
+captures/
+screenshots/
+
+# YOLO models
+*.pt
+runs/
+
+# Datasets (training)
+datasets/
+!models/examguard_best.pt
+
+# Brouillons du rapport
+docs/rapport/source.pdf
+docs/rapport/source.txt
